@@ -1,9 +1,3 @@
-.git/
-.ipynb_checkpoints
-phitronenv/
-.vscode/
-__pycache__/
-*.mp3
-*.mp4
-*.csv
-*.html
+*.gdoc
+*.gsheet
+*.gslides
